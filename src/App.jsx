@@ -15,7 +15,7 @@ function Brand(){return <div className="brand"><div className="brand-mark"><Mess
 function Avatar({src,name='م',size='md',online=false}){return <div className={`avatar ${size}`}>{src?<img src={src} alt=""/>:<span>{name?.trim()?.[0]||'؟'}</span>}{online&&<i/>}</div>}
 
 export default function App(){
-  const [stage,setStage]=useState('auth');
+  const [stage,setStage]=useState('app');
   const [authMode,setAuthMode]=useState('login');
   const [name,setName]=useState(''); const [email,setEmail]=useState(''); const [password,setPassword]=useState('');
   const [profileName,setProfileName]=useState(''); const [photo,setPhoto]=useState('');
